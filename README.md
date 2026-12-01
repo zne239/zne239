@@ -11,10 +11,6 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=zne239&label=Profile%20views&color=bd93f9&style=flat-square" alt="Profile views" />
-</p>
-
-<p align="center">
   <img src="assets/divider.svg" width="100%" alt="divider" />
 </p>
 
