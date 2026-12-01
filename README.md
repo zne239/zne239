@@ -20,7 +20,7 @@
 
 ## 🧠 About me
 
-<img align="right" width="260" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cat typing on a laptop" />
+<img align="right" width="150" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cat typing on a laptop" />
 
 - 🤖 I do **vibe coding** whenever I'm bored
 - 🧪 Expect random experiments, small side projects and half-finished ideas
