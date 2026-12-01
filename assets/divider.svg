@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="8" viewBox="0 0 800 8">
+  <defs>
+    <linearGradient id="dracula" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#bd93f9"/>
+      <stop offset="0.25" stop-color="#ff79c6"/>
+      <stop offset="0.5" stop-color="#8be9fd"/>
+      <stop offset="0.75" stop-color="#50fa7b"/>
+      <stop offset="1" stop-color="#bd93f9"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="800 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="2" width="800" height="4" rx="2" fill="url(#dracula)"/>
+</svg>
