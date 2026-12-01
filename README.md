@@ -24,8 +24,6 @@
 
 - 🤖 I do **vibe coding** whenever I'm bored
 - 🧪 Expect random experiments, small side projects and half-finished ideas
-- 🌱 Always learning something new along the way
-- 💬 Feel free to look around and open an issue if something catches your eye
 
 <br clear="right" />
 
@@ -50,16 +48,6 @@
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=zne239&theme=dracula&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="divider" />
-</p>
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zne239&theme=dracula&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" />
 </p>
 
 <p align="center">
