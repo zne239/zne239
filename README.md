@@ -1,12 +1,12 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,100:ff79c6&height=200&section=header&text=zne239&fontSize=70&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38" alt="zne239 banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,100:ff79c6&height=200&section=header&text=zne&fontSize=70&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38" alt="zne banner" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/zne239">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF79C6&center=true&vCenter=true&width=520&lines=Hi+there!+I'm+zne239+%F0%9F%91%8B;Vibe+coding+when+I'm+bored;Building+random+stuff+just+for+fun;Welcome+to+my+corner+of+GitHub" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF79C6&center=true&vCenter=true&width=520&lines=Hi+there!+I'm+zne+%F0%9F%91%8B;Vibe+coding+when+I'm+bored;Building+random+stuff+just+for+fun;Welcome+to+my+corner+of+GitHub" alt="Typing SVG" />
   </a>
 </p>
 
