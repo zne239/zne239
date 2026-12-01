@@ -20,10 +20,12 @@
 
 ## 🧠 About me
 
-<img align="left" width="150" hspace="24" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cat typing on a laptop" />
-
-- 🤖 I do **vibe coding** whenever I'm bored
-- 🧪 Expect random experiments,<br>small side projects and half-finished ideas
+<p>
+  <img align="left" width="150" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cat typing on a laptop" />
+  &nbsp;&nbsp;&nbsp;&nbsp;🤖 I do <b>vibe coding</b> whenever I'm bored<br><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;🧪 Expect random experiments,<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;small side projects and half-finished ideas
+</p>
 
 <br clear="left" />
 
