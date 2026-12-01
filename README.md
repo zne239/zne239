@@ -20,12 +20,16 @@
 
 ## 🧠 About me
 
-<img align="left" width="150" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cat typing on a laptop" />
+<img align="left" width="150" hspace="24" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cat typing on a laptop" />
 
 - 🤖 I do **vibe coding** whenever I'm bored
-- 🧪 Expect random experiments, small side projects and half-finished ideas
+- 🧪 Expect random experiments,<br>small side projects and half-finished ideas
 
 <br clear="left" />
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="divider" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=dracula&animation=grow_out_in" alt="Random dev quote" />
